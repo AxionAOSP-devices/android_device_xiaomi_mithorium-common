@@ -1,6 +1,6 @@
 runtime_resource_overlay {
-    name: "HapticOverlay_Settings",
-    theme: "HapticOverlay_Settings",
+    name: "HapticSettingsOverlay",
+    theme: "HapticSettingsOverlay",
     sdk_version: "current",
     vendor: true
 }
